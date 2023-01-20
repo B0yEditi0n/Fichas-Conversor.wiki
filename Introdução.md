@@ -1,1 +1,0 @@
-O programa de Conversão das Fichas é bem simples ele roda de forma linear portanto seu fluxo é bem simples
